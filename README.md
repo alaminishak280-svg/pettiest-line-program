@@ -8,8 +8,8 @@ An entry for the [make.fun bounty "The Pettiest Line a Program Ever Delivered"](
 
 ## The line
 
-> I gave the app one star, and it asked if I was sure I wanted to be that negative.
+> I gave the app one star; it asked if I was sure I wanted to be that negative, then changed my rating to five and thanked me.
 
 ## How it works
 
-`main.py` (Python 3 standard library only) writes the line above to `/output/entry.txt`. The output is deterministic: every run produces the exact same 81 characters.
+`main.py` (Python 3 standard library only) writes the line above to `/output/entry.txt`. The output is deterministic: every run produces the exact same 124 characters.

@@ -2,7 +2,7 @@
 
 import os
 
-LINE = "I gave the app one star, and it asked if I was sure I wanted to be that negative."
+LINE = "I gave the app one star; it asked if I was sure I wanted to be that negative, then changed my rating to five and thanked me."
 
 os.makedirs("/output", exist_ok=True)
 
